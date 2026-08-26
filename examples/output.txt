@@ -1,0 +1,2 @@
+Here is the result:
+{"status":"supported","confidence":0.82}

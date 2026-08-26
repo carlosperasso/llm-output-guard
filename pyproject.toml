@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-output-guard"
+version = "1.0.0"
+description = "A strict JSON contract validator for language-model outputs."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Carlos Perasso" }]
+keywords = ["llm", "ai", "audit", "reliability", "local"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+llm-output-guard = "llm_output_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
